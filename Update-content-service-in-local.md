@@ -1,0 +1,2 @@
+ 1. Get content-service jar file from [file](https://drive.google.com/file/d/1UHXm_3lq-EUNfkHW6GTGP1tecGwhmkhs/view?usp=sharing)
+2. run service by using command : `java -jar -Dserver.port=8081 -DMONGO_HOST=localhost -DMONGO_PORT=27017 -DMONGO_DB=content_repo content-service-0.0.1-SNAPSHOT.jar`
