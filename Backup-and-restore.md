@@ -1,10 +1,12 @@
 # Backup and restore
 * Pay attention to backup your database frequently
+
 In order to to that you can use contab schedule task:
 ```
 0 0,6 * * * /home/ubuntu/backupscript.sh
 ```
 In this contab config, the script named _backupscript.sh_ will be run At minute 0 past hour 0 and 6.
+
 If you want to check contab time config go [here](https://crontab.guru/#0_0,6_*_*_*)
 ## postgres 
 ### backup
