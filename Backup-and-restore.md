@@ -45,6 +45,8 @@ mongorestore dump-2013-10-25/
 By which:
 * dump-2013-10-25 is backup's folder 
 
+_**Please check the 'deploy' branch, in which I put some sample configuration file.**_
+
 Documentation:
 1. https://docs.mongodb.com/manual/tutorial/backup-and-restore-tools/#basic-mongodump-operations
 2. https://www.postgresql.org/docs/9.1/backup.html
